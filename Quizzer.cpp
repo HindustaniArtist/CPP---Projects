@@ -920,7 +920,7 @@ int main()
 
         cout << "Question 24 : " << Q24 << endl;
         getline(cin, A24);
-        if (A24 == "Enrico Fermi" || A24 == "enrico fermi")
+        if (A24 == "Harold Lichtenberger" || A24 == "harold lichtenberger")
         {
             cout << "Correct!" << endl
                  << endl;
@@ -928,7 +928,7 @@ int main()
         }
         else
         {
-            cout << "Incorrect! The correct answer is Enrico Fermi." << endl
+            cout << "Incorrect! The correct answer is Harold Lichtenberger." << endl
                  << endl;
         }
 
@@ -1050,7 +1050,7 @@ int main()
         break;
 
     default:
-        cout << "Invalid choice, Please restart the quiz and select a valid difficulty level." << endl
+        cout << "Invalid choice. Please restart the quiz and select a valid difficulty level." << endl
              << endl;
     }
 
