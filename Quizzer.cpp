@@ -529,7 +529,7 @@ int main()
         }
         else
         {
-            cout << "Incorrect! The correct answer is 45 Trillion." << endl
+            cout << "Incorrect! The correct answer is 45 trillion." << endl
                  << endl;
         }
 
@@ -984,7 +984,7 @@ int main()
         }
         else
         {
-            cout << "Incorrect! The correct answer is 45 Trillion." << endl
+            cout << "Incorrect! The correct answer is 45 trillion." << endl
                  << endl;
         }
 
