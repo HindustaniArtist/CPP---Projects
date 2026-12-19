@@ -2,7 +2,7 @@
 // Class: 9th Standard 'B' Section
 // School: Sarvodaya National Public School, Bengaluru
 // Created on: 17th December 2026
-// Updated on: 17th December 2026, 13:33 PM
+// Updated on: 19th December 2026, 12:45 PM
 
 #include <iostream>
 #include <string>
@@ -73,7 +73,7 @@ int main()
 
         cout << "Question 1 : " << Q1 << endl;
         getline(cin, A1);
-        if (A1 == "Washington D.C." || A1 == "Washington" || A1 == "washington d.c." || A1 == "washington")
+        if ((A1 == "Washington D.C.") || (A1 == "Washington") || (A1 == "washington d.c.") || (A1 == "washington"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -87,7 +87,7 @@ int main()
 
         cout << "Question 2 : " << Q2 << endl;
         getline(cin, A2);
-        if (A2 == "Peru" || A2 == "peru")
+        if ((A2 == "Peru") || (A2 == "peru"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -101,7 +101,7 @@ int main()
 
         cout << "Question 3 : " << Q3 << endl;
         getline(cin, A3);
-        if (A3 == "Bengaluru" || A3 == "bengaluru")
+        if ((A3 == "Bengaluru") || (A3 == "bengaluru"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -115,7 +115,7 @@ int main()
 
         cout << "Question 4 : " << Q4 << endl;
         getline(cin, A4);
-        if (A4 == "Egypt" || A4 == "egypt")
+        if ((A4 == "Egypt") || (A4 == "egypt"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -129,7 +129,7 @@ int main()
 
         cout << "Question 5 : " << Q5 << endl;
         getline(cin, A5);
-        if (A5 == "Nile" || A5 == "nile")
+        if ((A5 == "Nile") || (A5 == "nile"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -143,7 +143,7 @@ int main()
 
         cout << "Question 6 : " << Q6 << endl;
         getline(cin, A6);
-        if (A6 == "Russia" || A6 == "russia")
+        if ((A6 == "Russia") || (A6 == "russia"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -157,7 +157,7 @@ int main()
 
         cout << "Question 7 : " << Q7 << endl;
         getline(cin, A7);
-        if (A7 == "Bombay" || A7 == "bombay")
+        if ((A7 == "Bombay") || (A7 == "bombay"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -171,7 +171,7 @@ int main()
 
         cout << "Question 8 : " << Q8 << endl;
         getline(cin, A8);
-        if (A8 == "Calculus" || A8 == "calculus")
+        if ((A8 == "Calculus") || (A8 == "calculus"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -185,7 +185,7 @@ int main()
 
         cout << "Question 9 : " << Q9 << endl;
         getline(cin, A9);
-        if (A9 == "Neil Armstrong" || A9 == "neil armstrong")
+        if ((A9 == "Neil Armstrong") || (A9 == "neil armstrong"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -199,7 +199,7 @@ int main()
 
         cout << "Question 10 : " << Q10 << endl;
         getline(cin, A10);
-        if (A10 == "Thomas Alva Edison" || A10 == "thomas alva edison")
+        if ((A10 == "Thomas Alva Edison") || (A10 == "thomas alva edison"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -248,7 +248,7 @@ int main()
 
         cout << "Question 1 : " << Q11 << endl;
         getline(cin, A11);
-        if (A11 == "Little Boy and Fat Man" || A11 == "little boy and fat man")
+        if ((A11 == "Little Boy and Fat Man") || (A11 == "little boy and fat man"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -262,7 +262,7 @@ int main()
 
         cout << "Question 2 : " << Q12 << endl;
         getline(cin, A12);
-        if (A12 == "Distillation" || A12 == "distillation")
+        if ((A12 == "Distillation") || (A12 == "distillation"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -276,7 +276,7 @@ int main()
 
         cout << "Question 3 : " << Q13 << endl;
         getline(cin, A13);
-        if (A13 == "Nelson Mandela" || A13 == "nelson mandela")
+        if ((A13 == "Nelson Mandela") || (A13 == "nelson mandela"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -290,7 +290,7 @@ int main()
 
         cout << "Question 4 : " << Q14 << endl;
         getline(cin, A14);
-        if (A14 == "Asia and Oceania" || A14 == "asia and oceania")
+        if ((A14 == "Asia and Oceania") || (A14 == "asia and oceania"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -304,7 +304,7 @@ int main()
 
         cout << "Question 5 : " << Q15 << endl;
         getline(cin, A15);
-        if (A15 == "Calcutta" || A15 == "calcutta" || A15 == "Kolkata" || A15 == "kolkata")
+        if ((A15 == "Calcutta") || (A15 == "calcutta") || (A15 == "Kolkata") || (A15 == "kolkata"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -318,7 +318,7 @@ int main()
 
         cout << "Question 6 : " << Q16 << endl;
         getline(cin, A16);
-        if (A16 == "Benito Mussolini" || A16 == "benito mussolini")
+        if ((A16 == "Benito Mussolini") || (A16 == "benito mussolini"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -332,7 +332,7 @@ int main()
 
         cout << "Question 7 : " << Q17 << endl;
         getline(cin, A17);
-        if (A17 == "Intel Pentium Chip" || A17 == "intel pentium chip")
+        if ((A17 == "Intel Pentium Chip") || (A17 == "intel pentium chip"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -346,7 +346,7 @@ int main()
 
         cout << "Question 8 : " << Q18 << endl;
         getline(cin, A18);
-        if (A18 == "Nalanda and Takshashila" || A18 == "nalanda and takshashila")
+        if ((A18 == "Nalanda and Takshashila") || (A18 == "nalanda and takshashila"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -360,7 +360,7 @@ int main()
 
         cout << "Question 9 : " << Q19 << endl;
         getline(cin, A19);
-        if (A19 == "Mario" || A19 == "mario")
+        if ((A19 == "Mario") || (A19 == "mario"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -374,7 +374,7 @@ int main()
 
         cout << "Question 10 : " << Q20 << endl;
         getline(cin, A20);
-        if (A20 == "Gaokao" || A20 == "gaokao")
+        if ((A20 == "Gaokao") || (A20 == "gaokao"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -423,7 +423,7 @@ int main()
 
         cout << "Question 1 : " << Q21 << endl;
         getline(cin, A21);
-        if (A21 == "Touch the Sky with Glory" || A21 == "touch the sky with glory")
+        if ((A21 == "Touch the Sky with Glory") || (A21 == "touch the sky with glory"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -437,7 +437,7 @@ int main()
 
         cout << "Question 2 : " << Q22 << endl;
         getline(cin, A22);
-        if (A22 == "Janissary" || A22 == "janissary")
+        if ((A22 == "Janissary") || (A22 == "janissary"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -451,7 +451,7 @@ int main()
 
         cout << "Question 3 : " << Q23 << endl;
         getline(cin, A23);
-        if (A23 == "Alexander Fleming" || A23 == "alexander fleming")
+        if ((A23 == "Alexander Fleming") || (A23 == "alexander fleming"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -465,7 +465,7 @@ int main()
 
         cout << "Question 4 : " << Q24 << endl;
         getline(cin, A24);
-        if (A24 == "Harold Lichtenberger" || A24 == "harold lichtenberger")
+        if ((A24 == "Harold Lichtenberger") || (A24 == "harold lichtenberger"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -479,7 +479,7 @@ int main()
 
         cout << "Question 5 : " << Q25 << endl;
         getline(cin, A25);
-        if (A25 == "Edward Teller" || A25 == "edward teller")
+        if ((A25 == "Edward Teller") || (A25 == "edward teller"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -493,7 +493,7 @@ int main()
 
         cout << "Question 6 : " << Q26 << endl;
         getline(cin, A26);
-        if (A26 == "Lahore" || A26 == "lahore")
+        if ((A26 == "Lahore") || (A26 == "lahore"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -507,7 +507,7 @@ int main()
 
         cout << "Question 7 : " << Q27 << endl;
         getline(cin, A27);
-        if (A27 == "Khudadad Khan" || A27 == "khudadad khan")
+        if ((A27 == "Khudadad Khan") || (A27 == "khudadad khan"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -521,7 +521,7 @@ int main()
 
         cout << "Question 8 : " << Q28 << endl;
         getline(cin, A28);
-        if (A28 == "45 trillion")
+        if ((A28 == "45 trillion") || (A28 == "45 Trillion"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -535,7 +535,7 @@ int main()
 
         cout << "Question 9 : " << Q29 << endl;
         getline(cin, A29);
-        if (A29 == "Nicholas II" || A29 == "nicholas ii")
+        if ((A29 == "Nicholas II") || (A29 == "nicholas ii"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -549,7 +549,7 @@ int main()
 
         cout << "Question 10 : " << Q30 << endl;
         getline(cin, A30);
-        if (A30 == "C" || A30 == "c" || A30 == "C Programming Language" || A30 == "c programming language")
+        if ((A30 == "C") || (A30 == "c") || (A30 == "C Programming Language") || (A30 == "c programming language"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -598,7 +598,7 @@ int main()
 
         cout << "Question 1 : " << Q1 << endl;
         getline(cin, A1);
-        if (A1 == "Washington D.C." || A1 == "Washington" || A1 == "washington d.c." || A1 == "washington")
+        if ((A1 == "Washington D.C.") || (A1 == "Washington") || (A1 == "washington d.c.") || (A1 == "washington"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -612,7 +612,7 @@ int main()
 
         cout << "Question 2 : " << Q2 << endl;
         getline(cin, A2);
-        if (A2 == "Peru" || A2 == "peru")
+        if ((A2 == "Peru") || (A2 == "peru"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -626,7 +626,7 @@ int main()
 
         cout << "Question 3 : " << Q3 << endl;
         getline(cin, A3);
-        if (A3 == "Bengaluru" || A3 == "bengaluru")
+        if ((A3 == "Bengaluru") || (A3 == "bengaluru"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -640,7 +640,7 @@ int main()
 
         cout << "Question 4 : " << Q4 << endl;
         getline(cin, A4);
-        if (A4 == "Egypt" || A4 == "egypt")
+        if ((A4 == "Egypt") || (A4 == "egypt"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -654,7 +654,7 @@ int main()
 
         cout << "Question 5 : " << Q5 << endl;
         getline(cin, A5);
-        if (A5 == "Nile" || A5 == "nile")
+        if ((A5 == "Nile") || (A5 == "nile"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -668,7 +668,7 @@ int main()
 
         cout << "Question 6 : " << Q6 << endl;
         getline(cin, A6);
-        if (A6 == "Russia" || A6 == "russia")
+        if ((A6 == "Russia") || (A6 == "russia"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -682,7 +682,7 @@ int main()
 
         cout << "Question 7 : " << Q7 << endl;
         getline(cin, A7);
-        if (A7 == "Bombay" || A7 == "bombay")
+        if ((A7 == "Bombay") || (A7 == "bombay"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -696,7 +696,7 @@ int main()
 
         cout << "Question 8 : " << Q8 << endl;
         getline(cin, A8);
-        if (A8 == "Calculus" || A8 == "calculus")
+        if ((A8 == "Calculus") || (A8 == "calculus"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -710,7 +710,7 @@ int main()
 
         cout << "Question 9 : " << Q9 << endl;
         getline(cin, A9);
-        if (A9 == "Neil Armstrong" || A9 == "neil armstrong")
+        if ((A9 == "Neil Armstrong") || (A9 == "neil armstrong"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -724,7 +724,7 @@ int main()
 
         cout << "Question 10 : " << Q10 << endl;
         getline(cin, A10);
-        if (A10 == "Thomas Alva Edison" || A10 == "thomas alva edison")
+        if ((A10 == "Thomas Alva Edison") || (A10 == "thomas alva edison"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -738,7 +738,7 @@ int main()
 
         cout << "Question 11 : " << Q11 << endl;
         getline(cin, A11);
-        if (A11 == "Little Boy and Fat Man" || A11 == "little boy and fat man")
+        if ((A11 == "Little Boy and Fat Man") || (A11 == "little boy and fat man"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -752,7 +752,7 @@ int main()
 
         cout << "Question 12 : " << Q12 << endl;
         getline(cin, A12);
-        if (A12 == "Distillation" || A12 == "distillation")
+        if ((A12 == "Distillation") || (A12 == "distillation"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -766,7 +766,7 @@ int main()
 
         cout << "Question 13 : " << Q13 << endl;
         getline(cin, A13);
-        if (A13 == "Nelson Mandela" || A13 == "nelson mandela")
+        if ((A13 == "Nelson Mandela") || (A13 == "nelson mandela"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -780,7 +780,7 @@ int main()
 
         cout << "Question 14 : " << Q14 << endl;
         getline(cin, A14);
-        if (A14 == "Asia and Oceania" || A14 == "asia and oceania")
+        if ((A14 == "Asia and Oceania") || (A14 == "asia and oceania"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -794,7 +794,7 @@ int main()
 
         cout << "Question 15 : " << Q15 << endl;
         getline(cin, A15);
-        if (A15 == "Calcutta" || A15 == "calcutta" || A15 == "Kolkata" || A15 == "kolkata")
+        if ((A15 == "Calcutta") || (A15 == "calcutta") || (A15 == "Kolkata") || (A15 == "kolkata"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -808,7 +808,7 @@ int main()
 
         cout << "Question 16 : " << Q16 << endl;
         getline(cin, A16);
-        if (A16 == "Benito Mussolini" || A16 == "benito mussolini")
+        if ((A16 == "Benito Mussolini") || (A16 == "benito mussolini"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -822,7 +822,7 @@ int main()
 
         cout << "Question 17 : " << Q17 << endl;
         getline(cin, A17);
-        if (A17 == "Intel Pentium Chip" || A17 == "intel pentium chip")
+        if ((A17 == "Intel Pentium Chip") || (A17 == "intel pentium chip"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -836,7 +836,7 @@ int main()
 
         cout << "Question 18 : " << Q18 << endl;
         getline(cin, A18);
-        if (A18 == "Nalanda and Takshashila" || A18 == "nalanda and takshashila")
+        if ((A18 == "Nalanda and Takshashila") || (A18 == "nalanda and takshashila"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -850,7 +850,7 @@ int main()
 
         cout << "Question 19 : " << Q19 << endl;
         getline(cin, A19);
-        if (A19 == "Mario" || A19 == "mario")
+        if ((A19 == "Mario") || (A19 == "mario"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -864,7 +864,7 @@ int main()
 
         cout << "Question 20 : " << Q20 << endl;
         getline(cin, A20);
-        if (A20 == "Gaokao" || A20 == "gaokao")
+        if ((A20 == "Gaokao") || (A20 == "gaokao"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -878,7 +878,7 @@ int main()
 
         cout << "Question 21 : " << Q21 << endl;
         getline(cin, A21);
-        if (A21 == "Touch the Sky with Glory" || A21 == "touch the sky with glory")
+        if ((A21 == "Touch the Sky with Glory") || (A21 == "touch the sky with glory"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -892,7 +892,7 @@ int main()
 
         cout << "Question 22 : " << Q22 << endl;
         getline(cin, A22);
-        if (A22 == "Janissary" || A22 == "janissary")
+        if ((A22 == "Janissary") || (A22 == "janissary"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -906,7 +906,7 @@ int main()
 
         cout << "Question 23 : " << Q23 << endl;
         getline(cin, A23);
-        if (A23 == "Alexander Fleming" || A23 == "alexander fleming")
+        if ((A23 == "Alexander Fleming") || (A23 == "alexander fleming"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -920,7 +920,7 @@ int main()
 
         cout << "Question 24 : " << Q24 << endl;
         getline(cin, A24);
-        if (A24 == "Harold Lichtenberger" || A24 == "harold lichtenberger")
+        if ((A24 == "Harold Lichtenberger") || (A24 == "harold lichtenberger"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -934,7 +934,7 @@ int main()
 
         cout << "Question 25 : " << Q25 << endl;
         getline(cin, A25);
-        if (A25 == "Edward Teller" || A25 == "edward teller")
+        if ((A25 == "Edward Teller") || (A25 == "edward teller"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -948,7 +948,7 @@ int main()
 
         cout << "Question 26 : " << Q26 << endl;
         getline(cin, A26);
-        if (A26 == "Lahore" || A26 == "lahore")
+        if ((A26 == "Lahore") || (A26 == "lahore"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -962,7 +962,7 @@ int main()
 
         cout << "Question 27 : " << Q27 << endl;
         getline(cin, A27);
-        if (A27 == "Khudadad Khan" || A27 == "khudadad khan")
+        if ((A27 == "Khudadad Khan") || (A27 == "khudadad khan"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -976,7 +976,7 @@ int main()
 
         cout << "Question 28 : " << Q28 << endl;
         getline(cin, A28);
-        if (A28 == "45 trillion")
+        if ((A28 == "45 trillion") || (A28 == "45 Trillion"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -990,7 +990,7 @@ int main()
 
         cout << "Question 29 : " << Q29 << endl;
         getline(cin, A29);
-        if (A29 == "Nicholas II" || A29 == "nicholas ii")
+        if ((A29 == "Nicholas II") || (A29 == "nicholas ii"))
         {
             cout << "Correct!" << endl
                  << endl;
@@ -1004,7 +1004,7 @@ int main()
 
         cout << "Question 30 : " << Q30 << endl;
         getline(cin, A30);
-        if (A30 == "C" || A30 == "c" || A30 == "C Programming Language" || A30 == "c programming language")
+        if ((A30 == "C") || (A30 == "c") || (A30 == "C Programming Language") || (A30 == "c programming language"))
         {
             cout << "Correct!" << endl
                  << endl;
