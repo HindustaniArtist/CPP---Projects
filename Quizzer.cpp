@@ -2,7 +2,7 @@
 // Class: 9th Standard 'B' Section
 // School: Sarvodaya National Public School, Bengaluru
 // Created on: 17th December 2026
-// Updated on: 19th December 2026, 12:45 PM
+// Updated on: 19th December 2026, 16:36 PM
 
 #include <iostream>
 #include <string>
@@ -1052,12 +1052,13 @@ int main()
     default:
         cout << "Invalid choice. Please restart the quiz and select a valid difficulty level." << endl
              << endl;
+        break;
     }
 
     cout << "Thank you for playing the Quizzer!" << endl;
     cout << "We hope you enjoyed the quiz and learned something new!" << endl
          << endl;
-    cout << "Press Enter to exit the quiz.........." << endl;
+    cout << "Press Enter to exit the Quizzer.........." << endl;
     cin.ignore();
 
     return 0;
